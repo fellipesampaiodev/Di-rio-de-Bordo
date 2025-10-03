@@ -1,0 +1,60 @@
+body {
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    
+    
+    h1 {
+    text-align: center;
+    color: #4CAF50;
+    }
+    
+    
+    form input, form textarea, form button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    }
+    
+    
+    form button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    }
+    
+    
+    form button:hover {
+    background: #45a049;
+    }
+    
+    
+    #entries-list {
+    list-style: none;
+    padding: 0;
+    }
+    
+    
+    #entries-list li {
+    background: #e8f5e9;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+    
+    
+    #entries-list li button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+    }
